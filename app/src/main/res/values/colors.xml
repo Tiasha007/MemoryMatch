@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Candy palette -->
+    <color name="candy_purple">#8B5CF6</color>
+    <color name="candy_purple_dark">#4C1D95</color>
+    <color name="candy_purple_light">#C4B5FD</color>
+    <color name="candy_pink">#FF4D8D</color>
+    <color name="candy_yellow">#FFD93D</color>
+    <color name="candy_green">#20C65B</color>
+    <color name="candy_blue">#1CB0F6</color>
+    <color name="candy_orange">#FF8A00</color>
+    <color name="candy_red">#E5484D</color>
+    <color name="candy_text">#2D1B69</color>
+
+    <color name="gm_text_light">#FFFFFF</color>
+    <color name="gm_text_dark">#4A2F00</color>
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gm_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <ImageView
+            android:id="@+id/imgFailed"
+            android:layout_width="240dp"
+            android:layout_height="260dp"
+            android:contentDescription="Sad girl, time is up"
+            android:src="@drawable/illus_sad_girl" />
+
+        <TextView
+            android:id="@+id/tvFailedTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="sans-serif-black"
+            android:shadowColor="#FF8FCB"
+            android:shadowDx="0"
+            android:shadowDy="5"
+            android:shadowRadius="1"
+            android:text="Time's Up!"
+            android:textColor="#4C1D95"
+            android:textSize="40sp" />
+
+        <TextView
+            android:id="@+id/tvFailedLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_chip"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="5dp"
+            android:text="Level 1"
+            android:textColor="#6D28D9"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFailedMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="So close! Don't give up,\nyou've got this. 💪"
+            android:textColor="#7C3AED"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnTryAgain"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/gm_level_pink"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:shadowColor="#66000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="1"
+            android:stateListAnimator="@null"
+            android:text="🔄  Try Again"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnFailedLeaderboard"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/gm_level_yellow"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:stateListAnimator="@null"
+            android:text="🏆  Leaderboard"
+            android:textAllCaps="false"
+            android:textColor="#4A2F00"
+            android:textSize="17sp" />
+
+    </LinearLayout>
+</ScrollView>

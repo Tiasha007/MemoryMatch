@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "865934783322",
+    "project_id": "tuntun-moshi",
+    "storage_bucket": "tuntun-moshi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865934783322:android:573156e6790e8e77d47963",
+        "android_client_info": {
+          "package_name": "com.example.fireproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865934783322-umiq643hingaq3g3208tktvu744bts80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKRnKQttgi5RI7boBOyXDrZswK7ydT3pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865934783322-umiq643hingaq3g3208tktvu744bts80.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865934783322:android:fbf46c8ff66d0c29d47963",
+        "android_client_info": {
+          "package_name": "com.example.memorymatch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865934783322-0q934iv7cudlvf30shk3vbnqttbotvee.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.memorymatch",
+            "certificate_hash": "013c1055d1832430f15abf07182b893a49c9ad8a"
+          }
+        },
+        {
+          "client_id": "865934783322-umiq643hingaq3g3208tktvu744bts80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKRnKQttgi5RI7boBOyXDrZswK7ydT3pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865934783322-umiq643hingaq3g3208tktvu744bts80.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

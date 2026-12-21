@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root is a FrameLayout so the hamburger dropdown can float over the game. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gm_bg"
+    android:fitsSystemWindows="true">
+
+    <!-- ================= GAME CONTENT ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Top bar: hamburger + title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnMenu"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@drawable/gm_btn_menu"
+                android:contentDescription="Menu"
+                android:paddingBottom="14dp"
+                android:paddingHorizontal="12dp"
+                android:paddingTop="9dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_burger" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:shadowColor="#FF8FCB"
+                android:shadowDx="0"
+                android:shadowDy="4"
+                android:shadowRadius="1"
+                android:text="🧠 Memory Match"
+                android:textColor="#4C1D95"
+                android:textSize="28sp" />
+
+            <!-- invisible spacer keeps the title centred -->
+            <View
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <!-- Levels -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnEasy"
+                android:layout_width="180dp"
+                android:layout_height="54dp"
+                android:background="@drawable/gm_level_green"
+                android:backgroundTint="@null"
+                android:elevation="0dp"
+                android:fontFamily="sans-serif-black"
+                android:insetBottom="0dp"
+                android:insetTop="0dp"
+                android:paddingBottom="6dp"
+                android:stateListAnimator="@null"
+                android:text="Level 1"
+                android:textAllCaps="false"
+                android:textColor="@color/gm_text_light"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnMedium"
+                android:layout_width="180dp"
+                android:layout_height="54dp"
+                android:background="@drawable/gm_level_yellow"
+                android:backgroundTint="@null"
+                android:elevation="0dp"
+                android:fontFamily="sans-serif-black"
+                android:insetBottom="0dp"
+                android:insetTop="0dp"
+                android:paddingBottom="6dp"
+                android:stateListAnimator="@null"
+                android:text="Level 2"
+                android:textAllCaps="false"
+                android:textColor="@color/gm_text_dark"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnHard"
+                android:layout_width="180dp"
+                android:layout_height="54dp"
+                android:background="@drawable/gm_level_pink"
+                android:backgroundTint="@null"
+                android:elevation="0dp"
+                android:fontFamily="sans-serif-black"
+                android:insetBottom="0dp"
+                android:insetTop="0dp"
+                android:paddingBottom="6dp"
+                android:stateListAnimator="@null"
+                android:text="Level 3"
+                android:textAllCaps="false"
+                android:textColor="@color/gm_text_light"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/gm_timer"
+            android:fontFamily="sans-serif-black"
+            android:paddingBottom="13dp"
+            android:paddingHorizontal="32dp"
+            android:paddingTop="8dp"
+            android:text="Time: 60s"
+            android:textColor="#E5484D"
+            android:textSize="22sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvMoves"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:background="@drawable/gm_tile_blue"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:paddingBottom="17dp"
+                android:paddingTop="11dp"
+                android:shadowColor="#55000000"
+                android:shadowDx="0"
+                android:shadowDy="2"
+                android:shadowRadius="1"
+                android:text="Moves: 0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvMatchedPairs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:background="@drawable/gm_tile_orange"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:paddingBottom="17dp"
+                android:paddingTop="11dp"
+                android:shadowColor="#55000000"
+                android:shadowDx="0"
+                android:shadowDy="2"
+                android:shadowRadius="1"
+                android:text="Matches: 0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHint"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/gm_btn_purple"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:shadowColor="#66000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="1"
+            android:stateListAnimator="@null"
+            android:text="💡 Hint (3)"
+            android:textAllCaps="false"
+            android:textColor="@color/gm_text_light"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="10dp"
+            android:background="@drawable/gm_status"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="10dp"
+            android:text="Find the matching pairs!"
+            android:textColor="#5B21B6"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvMemoryCards"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:padding="4dp" />
+    </LinearLayout>
+
+    <!-- ================= DROPDOWN MENU (hidden until hamburger tapped) ================= -->
+
+    <!-- tap outside the panel to close -->
+    <View
+        android:id="@+id/menuScrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#552D1B69"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/menuPanel"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="72dp"
+        android:background="@drawable/gm_panel"
+        android:elevation="16dp"
+        android:orientation="vertical"
+        android:paddingBottom="22dp"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="14dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnMenuLeaderboard"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/gm_level_yellow"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:stateListAnimator="@null"
+            android:text="🏆  Leaderboard"
+            android:textAllCaps="false"
+            android:textColor="#4A2F00"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/gm_btn_blue"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:shadowColor="#66000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="1"
+            android:stateListAnimator="@null"
+            android:text="🔄  Restart Game"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnMenuLogout"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/gm_btn_white"
+            android:backgroundTint="@null"
+            android:elevation="0dp"
+            android:fontFamily="sans-serif-black"
+            android:insetBottom="0dp"
+            android:insetTop="0dp"
+            android:paddingBottom="6dp"
+            android:stateListAnimator="@null"
+            android:text="🚪  Logout"
+            android:textAllCaps="false"
+            android:textColor="#E5484D"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</FrameLayout>

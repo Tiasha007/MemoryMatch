@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1E8FF">
+
+    <com.example.memorymatch.ConfettiView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvCongratulations"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎉 Congratulations! 🎉"
+            android:textColor="#673AB7"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+        <ImageView
+            android:id="@+id/ivCelebrationGirl"
+            android:layout_width="230dp"
+            android:layout_height="260dp"
+            android:src="@drawable/girl_celebrating"
+            android:scaleType="fitCenter"
+            android:contentDescription="Girl clapping in celebration"/>
+
+        <TextView
+            android:id="@+id/tvLevelCompleted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Level 1 Completed!"
+            android:textColor="#30206D"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/tvStars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="⭐⭐⭐"
+            android:textSize="46sp" />
+
+        <TextView
+            android:id="@+id/tvMovesUsed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Moves used: 0"
+            android:textColor="#6A4AA5"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amazing! You did it!"
+            android:textColor="#6A4AA5"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnUnlockNextLevel"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Unlock Level 2"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#7B35D8"/>
+
+    </LinearLayout>
+
+</FrameLayout>

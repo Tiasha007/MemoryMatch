@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- sky to lilac to bubblegum gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#E8DBFF"
+                android:endColor="#FFD3EA"
+                android:startColor="#BDEBFF" />
+        </shape>
+    </item>
+    <!-- playful bubbles -->
+    <item
+        android:gravity="top|right"
+        android:right="-60dp"
+        android:top="-50dp">
+        <shape android:shape="oval">
+            <size
+                android:width="200dp"
+                android:height="200dp" />
+            <solid android:color="#80FFFFFF" />
+        </shape>
+    </item>
+    <item
+        android:bottom="-80dp"
+        android:gravity="bottom|left"
+        android:left="-80dp">
+        <shape android:shape="oval">
+            <size
+                android:width="240dp"
+                android:height="240dp" />
+            <solid android:color="#66FFE15A" />
+        </shape>
+    </item>
+    <item
+        android:gravity="left|top"
+        android:left="-30dp"
+        android:top="280dp">
+        <shape android:shape="oval">
+            <size
+                android:width="90dp"
+                android:height="90dp" />
+            <solid android:color="#55FF6FB5" />
+        </shape>
+    </item>
+    <item
+        android:bottom="260dp"
+        android:gravity="right|bottom"
+        android:right="-24dp">
+        <shape android:shape="oval">
+            <size
+                android:width="76dp"
+                android:height="76dp" />
+            <solid android:color="#5538BDF8" />
+        </shape>
+    </item>
+</layer-list>
